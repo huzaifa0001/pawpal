@@ -1,0 +1,38 @@
+name: pawpal
+description: PawPal, a shared pet care app for families.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0          # SQLite database (all app data)
+  path: ^1.9.0             # Builds the database and photo file paths
+  path_provider: ^2.1.2    # App documents folder, where photos are kept
+  image_picker: ^1.0.7     # Pet and profile photos
+  crypto: ^3.0.3           # Salted password hashing
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
